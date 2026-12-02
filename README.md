@@ -4,7 +4,7 @@
 
 **Suocard** 是一个提供 Visa/Mastercard 虚拟卡在线申请服务的平台，支持 USDT 充值，开卡费用参考低至 3U，无需等待实体卡邮寄，为有海外支付需求的用户提供更多选择。
 
-**[👉 点击注册 Suocard，在线申请虚拟信用卡](https://suocard.com/register?source=partner&ref=00lcxda492bf2up)**
+**[👉 点击注册 Suocard，在线申请虚拟信用卡](https://suocard.com/register?source=partner&ref=86lwsea467bf3up)**
 
 ## 一、Suocard 虚拟信用卡核心优势
 
@@ -46,7 +46,7 @@
 
 实际费用以平台开卡页面为准。
 
-**[👉 注册 Suocard，查看虚拟卡类型及费率](https://suocard.com/register?source=partner&ref=00lcxda492bf2up)**
+**[👉 注册 Suocard，查看虚拟卡类型及费率](https://suocard.com/register?source=partner&ref=86lwsea467bf3up)**
 
 ## 四、Suocard 注册及开卡教程
 
@@ -54,7 +54,7 @@
 
 访问 Suocard 注册页面，按照提示填写信息并完成所需验证。
 
-[点击进入 Suocard 注册页面](https://suocard.com/register?source=partner&ref=00lcxda492bf2up)
+[点击进入 Suocard 注册页面](https://suocard.com/register?source=partner&ref=86lwsea467bf3up)
 
 ### 第二步：充值 USDT
 
@@ -85,7 +85,7 @@
 
 **3U 起开卡｜Visa/Mastercard｜USDT 充值｜多场景海外支付**
 
-**[👉 立即注册 Suocard，开启海外支付新体验](https://suocard.com/register?source=partner&ref=00lcxda492bf2up)**
+**[👉 立即注册 Suocard，开启海外支付新体验](https://suocard.com/register?source=partner&ref=86lwsea467bf3up)**
 
 ---
 
